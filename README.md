@@ -10,7 +10,7 @@ It goes one way only, from the laptop to the iPad. There is no password on the n
 
 ## Status
 
-Built and tested on the laptop on 24 December 2026, with a fake Jellyfin and with the real Obsidian app in iPad mode. The pack and the library are on the real NAS since the same day. **Not yet tried on a real iPad.**
+Built and tested on the laptop on 24 December 2026, with a fake Jellyfin and with the real Obsidian app in iPad mode. In use since the same day with a real Synology NAS, Jellyfin 12.4 and an iPad.
 
 ## On the iPad
 
