@@ -1,0 +1,5 @@
+{
+  "vault": "C:/Users/you/Documents/My Vault",
+  "to": "ssh:user@nas:/volume1/books/Notes",
+  "leave_out": ["Private", "Big files/video.mp4"]
+}

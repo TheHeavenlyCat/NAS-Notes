@@ -1,0 +1,9 @@
+{
+  "id": "nas-notes",
+  "name": "NAS Notes",
+  "version": "1.0.0",
+  "minAppVersion": "1.11.4",
+  "description": "Reads your notes from a Jellyfin book library on your NAS and puts them in this vault.",
+  "author": "TheHeavenlyCat",
+  "isDesktopOnly": false
+}
