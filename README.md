@@ -21,6 +21,8 @@ Do this once:
 3. In the settings of BRAT: "Add beta plugin", and type `TheHeavenlyCat/NAS-Notes`. Turn the plugin on.
 4. In the settings of NAS Notes: type the address of your Jellyfin, your user name and password, and tap **Log in**. The notes come in right away. Keep Obsidian open the first time, because about 93 MB has to come in. The text comes first, then the pictures.
 
+A local address such as `http://192.168.1.20:8096` works too. Then new notes only come in at home, and the iPad asks once if Obsidian may find devices on your local network.
+
 After that it works by itself: when you open Obsidian, when you come back to it, and every 10 minutes while it is open. With the NAS off you can still read everything.
 
 | Situation | What happens |
